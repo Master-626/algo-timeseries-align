@@ -1,0 +1,202 @@
+{
+  "version": 2,
+  "reference": "probe",
+  "clock_mode": "correct",
+  "signal_lag": null,
+  "time_unit": "s",
+  "window": 7,
+  "threshold": 3.5,
+  "timeline": {
+    "span": "union",
+    "start": "0",
+    "end": "10",
+    "last": "10",
+    "step": "1",
+    "rows": 11
+  },
+  "sensors": {
+    "probe": {
+      "input": {
+        "rows": 11,
+        "samples": 11,
+        "invalid": [],
+        "duplicate": [],
+        "backward": []
+      },
+      "clock": {
+        "applied": false,
+        "drift_ppm": null,
+        "offset_seconds": null,
+        "status": "reference"
+      },
+      "method": "linear",
+      "start": "0",
+      "end": "10",
+      "gap_rule": "auto",
+      "max_gap": "3",
+      "interval_count": 10,
+      "auto_gap_insufficient": false,
+      "gaps": [],
+      "outlier_check": {
+        "enabled": true,
+        "tested_centers": 5
+      },
+      "outliers": [
+        {
+          "line": 5,
+          "timestamp": "3",
+          "value": 90.0,
+          "median": 20.2,
+          "mad": 0.09999999999999787,
+          "score": 470.80100000001
+        }
+      ],
+      "counts": {
+        "linear": 4,
+        "nearest": 0,
+        "previous": 0,
+        "next": 0,
+        "exact": 7,
+        "outside": 0,
+        "gap": 0,
+        "unmatched": 0
+      }
+    },
+    "valve": {
+      "input": {
+        "rows": 8,
+        "samples": 8,
+        "invalid": [],
+        "duplicate": [],
+        "backward": []
+      },
+      "clock": {
+        "applied": true,
+        "drift_ppm": 200.0,
+        "offset_seconds": 0.25,
+        "source": "sync",
+        "pairs": 6,
+        "unmatched_sync": 0,
+        "screening": {
+          "strategy": "all",
+          "median_error_ns": {
+            "all": 0.0
+          },
+          "cutoff_ns": 2.0
+        },
+        "inliers": 5,
+        "rejected": [
+          {
+            "reference": "6",
+            "local": "6.35122"
+          }
+        ],
+        "status": "estimated",
+        "pivot": "0",
+        "support": {
+          "reference_start": "0",
+          "reference_end": "10",
+          "local_start": "0.25",
+          "local_end": "10.252",
+          "local_span": "10.002",
+          "before": "0",
+          "after": "0",
+          "long_extrapolation": false
+        },
+        "residual_dof": 3,
+        "rmse_seconds": 0.0,
+        "max_error_seconds": 0.0
+      },
+      "method": "previous",
+      "start": "0",
+      "end": "10",
+      "gap_rule": "auto",
+      "max_gap": "4.2",
+      "interval_count": 7,
+      "auto_gap_insufficient": false,
+      "gaps": [],
+      "outlier_check": {
+        "enabled": true,
+        "tested_centers": 2
+      },
+      "outliers": [],
+      "counts": {
+        "linear": 0,
+        "nearest": 0,
+        "previous": 5,
+        "next": 0,
+        "exact": 6,
+        "outside": 0,
+        "gap": 0,
+        "unmatched": 0
+      }
+    },
+    "flow": {
+      "input": {
+        "rows": 6,
+        "samples": 6,
+        "invalid": [],
+        "duplicate": [],
+        "backward": []
+      },
+      "clock": {
+        "applied": true,
+        "drift_ppm": 0.0,
+        "offset_seconds": 0.0,
+        "source": "sync",
+        "pairs": 3,
+        "unmatched_sync": 0,
+        "inliers": 3,
+        "rejected": [],
+        "status": "estimated",
+        "pivot": "2",
+        "support": {
+          "reference_start": "2",
+          "reference_end": "10",
+          "local_start": "2",
+          "local_end": "10",
+          "local_span": "8",
+          "before": "1",
+          "after": "0",
+          "long_extrapolation": false
+        },
+        "residual_dof": 1,
+        "rmse_seconds": 0.0,
+        "max_error_seconds": 0.0
+      },
+      "method": "linear",
+      "start": "1",
+      "end": "10",
+      "gap_rule": "auto",
+      "max_gap": "2.1",
+      "interval_count": 5,
+      "auto_gap_insufficient": false,
+      "gaps": [
+        {
+          "start": "2",
+          "end": "8",
+          "duration": "6"
+        }
+      ],
+      "outlier_check": {
+        "enabled": true,
+        "tested_centers": 0
+      },
+      "outliers": [],
+      "counts": {
+        "linear": 1,
+        "nearest": 0,
+        "previous": 0,
+        "next": 0,
+        "exact": 4,
+        "outside": 1,
+        "gap": 5,
+        "unmatched": 0
+      }
+    }
+  },
+  "csv": {
+    "bytes": 482,
+    "sha256": "70b603d82a17ba17e3e79f98b44fc8609ace09778569d42a3b40955ef9e74962"
+  }
+}
